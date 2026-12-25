@@ -11,6 +11,8 @@ A free desktop reader for PDF and e-books with an AI beside the page. Ask about 
 
 **Download for Windows 10/11 (64-bit):** [Krab-setup-x64.exe](https://github.com/Nutarak/ai-reader-releases/releases/latest/download/Krab-setup-x64.exe). No admin rights needed; installed copies update themselves. The installer is not code-signed yet, so Windows may warn about an unknown publisher.
 
+**Download for Linux (Ubuntu 22.04+, Debian 12+, x86-64):** [krab_amd64.deb](https://github.com/Nutarak/ai-reader-releases/releases/latest/download/krab_amd64.deb). Install it with `sudo apt install ./krab_amd64.deb`. Install newer versions the same way; the Linux version does not update itself.
+
 **Your data:** books, notes and API keys stay on your computer. When you ask a question, the relevant text or page images go to the AI service you chose.
 
 Found a problem? [Open an issue](https://github.com/Nutarak/ai-reader-releases/issues).
@@ -26,6 +28,8 @@ Found a problem? [Open an issue](https://github.com/Nutarak/ai-reader-releases/i
 
 **下载（Windows 10/11，64 位）**：[Krab-setup-x64.exe](https://github.com/Nutarak/ai-reader-releases/releases/latest/download/Krab-setup-x64.exe)。不需要管理员权限，安装后自动更新。安装包目前没有代码签名，Windows 可能提示发布者未知。
 
+**下载（Linux：Ubuntu 22.04 及以上、Debian 12 及以上，x86-64）**：[krab_amd64.deb](https://github.com/Nutarak/ai-reader-releases/releases/latest/download/krab_amd64.deb)。用 `sudo apt install ./krab_amd64.deb` 安装。Linux 版不会自动更新，升级时重新下载安装即可。
+
 **你的数据**：书籍、笔记和 API Key 保存在你的电脑上。提问时，相关的文字或页面图片会发送给你选择的 AI 服务。
 
 遇到问题请[提交 issue](https://github.com/Nutarak/ai-reader-releases/issues)。
@@ -40,6 +44,8 @@ Found a problem? [Open an issue](https://github.com/Nutarak/ai-reader-releases/i
 - **表示言語**：日本語、English、中文、Deutsch
 
 **ダウンロード（Windows 10/11、64 ビット）**：[Krab-setup-x64.exe](https://github.com/Nutarak/ai-reader-releases/releases/latest/download/Krab-setup-x64.exe)。管理者権限は不要で、自動更新に対応しています。インストーラーにはまだコード署名がないため、Windows が発行元不明の警告を出すことがあります。
+
+**ダウンロード（Linux：Ubuntu 22.04 以降、Debian 12 以降、x86-64）**：[krab_amd64.deb](https://github.com/Nutarak/ai-reader-releases/releases/latest/download/krab_amd64.deb)。`sudo apt install ./krab_amd64.deb` でインストールします。Linux 版は自動更新されないため、更新時は同じ手順で入れ直してください。
 
 **データの扱い**：本、メモ、API キーは自分のパソコンに保存されます。質問すると、関連する本文やページ画像が、選んだ AI サービスに送信されます。
 
